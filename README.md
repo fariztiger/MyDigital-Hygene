@@ -36,4 +36,4 @@ Ada taktik scam baru atau kesilapan fakta? Buka [issue](https://github.com/fariz
 
 ---
 
-<p align="center"><sub>Dibina untuk keselamatan digital rakyat Malaysia 🇲🇾</sub></p>
+<p align="center"><sub>Dibina untuk keselamatan digital rakyat Malaysia 🛡️🇲🇾-with ❤️ @fariztiger-🇲🇾🛡️</sub></p>
